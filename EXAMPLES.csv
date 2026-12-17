@@ -1,0 +1,323 @@
+﻿Chapter,Chapter title,Page,Topic,File,Chapter folder,Command,Before running,Direct packages,Expected result
+1,Python Fundamentals,9,Python Fundamentals,convert.py,chapter-01-python-fundamentals,python3 convert.py,,Standard library,68 F
+1,Python Fundamentals,10,How a script runs,trace.py,chapter-01-python-fundamentals,python3 trace.py,,Standard library,"Start
+Items: 12"
+1,Python Fundamentals,13,Syntax and indentation,ship.py,chapter-01-python-fundamentals,python3 ship.py,,Standard library,Ship
+1,Python Fundamentals,14,"Names, comments and style",label.py,chapter-01-python-fundamentals,python3 label.py,,Standard library,#3
+1,Python Fundamentals,15,Input and output,order.py,chapter-01-python-fundamentals,python3 order.py,Type 3 and 4 on separate lines.,Standard library,"Quantity: 3
+Unit price: 4
+Total: 12"
+1,Python Fundamentals,16,Command-line arguments,total.py,chapter-01-python-fundamentals,python3 total.py 3 4,,Standard library,Total: 12
+2,Variables & Data Types,17,Variables & Data Types,names.py,chapter-02-variables-data-types,python3 names.py,,Standard library,9 7
+2,Variables & Data Types,18,Unpacking values,range_ends.py,chapter-02-variables-data-types,python3 range_ends.py,,Standard library,"2 5
+5 2"
+2,Variables & Data Types,19,Numbers and missing values,readings.py,chapter-02-variables-data-types,python3 readings.py,,Standard library,"False True
+5.0"
+2,Variables & Data Types,20,Inspect a type,inspect_values.py,chapter-02-variables-data-types,python3 inspect_values.py,,Standard library,"int
+float
+complex
+bool
+NoneType
+True"
+2,Variables & Data Types,21,Conversion and truth,count.py,chapter-02-variables-data-types,python3 count.py,,Standard library,"True
+False
+43"
+2,Variables & Data Types,22,Precision and rounding,tenths.py,chapter-02-variables-data-types,python3 tenths.py,,Standard library,"0.30000000000000004
+True
+0.3"
+2,Variables & Data Types,23,Strings and Unicode,accents.py,chapter-02-variables-data-types,python3 accents.py,,Standard library,"1 2
+False
+True"
+2,Variables & Data Types,24,Indexing and slicing,orbit.py,chapter-02-variables-data-types,python3 orbit.py,,Standard library,"t
+rbi
+tibro"
+2,Variables & Data Types,25,Cleaning a string,label_text.py,chapter-02-variables-data-types,python3 label_text.py,,Standard library,"red?
+'  Red!  '"
+2,Variables & Data Types,26,"Search, split and join",colors.py,chapter-02-variables-data-types,python3 colors.py,,Standard library,"['red', 'blue']
+red/blue"
+2,Variables & Data Types,27,Formatting text,receipt.py,chapter-02-variables-data-types,python3 receipt.py,,Standard library,"Total: 12.50
+Qty: 003
+Paid: yes
+12.5"
+2,Variables & Data Types,28,Text and bytes,cafe.py,chapter-02-variables-data-types,python3 cafe.py,,Standard library,"4 5
+63 61 66 c3 a9
+True"
+3,Operators & Control Flow,29,Operators & Control Flow,boxes.py,chapter-03-operators-control-flow,python3 boxes.py,,Standard library,"2 1
+-3 2"
+3,Operators & Control Flow,30,Operator precedence,points.py,chapter-03-operators-control-flow,python3 points.py,,Standard library,"14
+20"
+3,Operators & Control Flow,31,Equality and identity,lists.py,chapter-03-operators-control-flow,python3 lists.py,,Standard library,"True False True
+[4, 7, 9] [4, 7]"
+3,Operators & Control Flow,32,Short-circuit logic,average.py,chapter-03-operators-control-flow,python3 average.py,,Standard library,"0 False
+3 True
+6 False"
+3,Operators & Control Flow,33,Bitwise operators,flags.py,chapter-03-operators-control-flow,python3 flags.py,,Standard library,"2
+010"
+3,Operators & Control Flow,34,Choosing a branch,delivery.py,chapter-03-operators-control-flow,python3 delivery.py,,Standard library,0
+3,Operators & Control Flow,35,Conditional expressions,pickup.py,chapter-03-operators-control-flow,python3 pickup.py,,Standard library,5
+3,Operators & Control Flow,36,Matching a pattern,command.py,chapter-03-operators-control-flow,python3 command.py,,Standard library,Move 2
+3,Operators & Control Flow,37,Guards on a match,steps.py,chapter-03-operators-control-flow,python3 steps.py,,Standard library,Invalid step
+3,Operators & Control Flow,38,Loops and ranges,even_numbers.py,chapter-03-operators-control-flow,python3 even_numbers.py,,Standard library,"[2, 4, 6]
+12"
+3,Operators & Control Flow,39,Number and pair items,scores.py,chapter-03-operators-control-flow,python3 scores.py,,Standard library,"1 A 8
+2 B 5"
+3,Operators & Control Flow,40,Controlling a while loop,countdown.py,chapter-03-operators-control-flow,python3 countdown.py,,Standard library,"4
+2"
+3,Operators & Control Flow,41,When a loop finishes,search.py,chapter-03-operators-control-flow,python3 search.py,,Standard library,Found 7
+3,Operators & Control Flow,42,Nested loops,seats.py,chapter-03-operators-control-flow,python3 seats.py,,Standard library,"1 full
+2 2
+3 1"
+4,Collections,43,Collections,list_readings.py,chapter-04-collections,python3 list_readings.py,,Standard library,"3 9
+[3, 8, 9]"
+4,Collections,44,Slices and updates,slices.py,chapter-04-collections,python3 slices.py,,Standard library,"[3, 7, 8, 9]
+[3, 6, 9]"
+4,Collections,45,List methods,add_items.py,chapter-04-collections,python3 add_items.py,,Standard library,"[1, [2, 3]] 2
+[1, 2, 3] 3"
+4,Collections,46,Sort and delete,fruit.py,chapter-04-collections,python3 fruit.py,,Standard library,"['fig', 'pear', 'plum']
+['pear', 'fig', 'plum']
+['fig', 'pear', 'plum'] None"
+4,Collections,47,Tuples,single.py,chapter-04-collections,python3 single.py,,Standard library,"(7,) 1
+7 int"
+4,Collections,48,Pack and unpack,point.py,chapter-04-collections,python3 point.py,,Standard library,"3 4
+('A', [3, 4, 5])"
+4,Collections,49,Dictionary lookups,stock.py,chapter-04-collections,python3 stock.py,,Standard library,"4
+0
+False"
+4,Collections,50,Iterate over a dictionary,products.py,chapter-04-collections,python3 products.py,,Standard library,"pen 4
+bag 1
+pad 2
+7"
+4,Collections,51,Update a dictionary,restock.py,chapter-04-collections,python3 restock.py,,Standard library,"0 1
+0 2
+{'pen': 6, 'pad': 0}"
+4,Collections,52,Merge and read nested data,merge.py,chapter-04-collections,python3 merge.py,,Standard library,"2 3
+{'x': 1}"
+4,Collections,53,Sets and frozensets,tags.py,chapter-04-collections,python3 tags.py,,Standard library,"['a', 'b', 'c']
+2 False"
+4,Collections,54,Set operations,groups.py,chapter-04-collections,python3 groups.py,,Standard library,"True
+[1, 2, 3, 4]
+[1, 3]"
+4,Collections,55,"Two names, one list",alias.py,chapter-04-collections,python3 alias.py,,Standard library,"[3, 8] True
+[3, 8] [0]"
+4,Collections,56,Shallow and deep copies,copies.py,chapter-04-collections,python3 copies.py,,Standard library,"[[8]] [[8]] [[3]]
+True"
+4,Collections,57,Choose a collection,catalog.py,chapter-04-collections,python3 catalog.py,,Standard library,"4 2
+sale 4"
+4,Collections,58,Which keys work?,seats_map.py,chapter-04-collections,python3 seats_map.py,,Standard library,"window
+2"
+4,Collections,59,Count and group items,counts.py,chapter-04-collections,python3 counts.py,,Standard library,"2 0
+{'a': 2, 'b': 1}"
+4,Collections,60,Stacks and queues,waiting.py,chapter-04-collections,python3 waiting.py,,Standard library,"A
+C
+['B']"
+5,Functions,61,Functions,area.py,chapter-05-functions,python3 area.py,,Standard library,"12
+22"
+5,Functions,62,Print or return?,portions.py,chapter-05-functions,python3 portions.py,,Standard library,"7
+None
+2 1"
+5,Functions,63,Arguments and defaults,shipping.py,chapter-05-functions,python3 shipping.py,,Standard library,"6
+10
+10"
+5,Functions,64,A fresh list for each call,pack.py,chapter-05-functions,python3 pack.py,,Standard library,"['A']
+['B']"
+5,Functions,65,Parameter kinds,ticket.py,chapter-05-functions,python3 ticket.py,,Standard library,"('A', 1, False)
+('B', 2, True)"
+5,Functions,66,Unpack a call,scaled.py,chapter-05-functions,python3 scaled.py,,Standard library,"24
+24"
+5,Functions,67,Collect extra arguments,totals.py,chapter-05-functions,python3 totals.py,,Standard library,"12
+12 kg"
+5,Functions,68,Forward a call,report.py,chapter-05-functions,python3 report.py,,Standard library,Total 12
+5,Functions,69,Where names live,names_local.py,chapter-05-functions,python3 names_local.py,,Standard library,"10
+3"
+5,Functions,70,Closures,multiply.py,chapter-05-functions,python3 multiply.py,,Standard library,10 15
+5,Functions,71,Functions as values,scores_key.py,chapter-05-functions,python3 scores_key.py,,Standard library,"[('B', 3), ('A', 8)]
+True False"
+5,Functions,72,Filter and transform,even_twice.py,chapter-05-functions,python3 even_twice.py,,Standard library,"[4, 8]
+[]"
+5,Functions,73,Docstrings and type hints,twice.py,chapter-05-functions,python3 twice.py,,Standard library,"Return twice the input.
+12
+haha"
+5,Functions,74,Recursion and the call stack,factorial.py,chapter-05-functions,python3 factorial.py,,Standard library,1 24
+6,Object-Oriented Programming,75,Object-Oriented Programming,meters.py,chapter-06-object-oriented-programming,python3 meters.py,,Standard library,"3 8
+False"
+6,Object-Oriented Programming,76,How methods receive self,advance.py,chapter-06-object-oriented-programming,python3 advance.py,,Standard library,5 None
+6,Object-Oriented Programming,77,Class and instance data,units.py,chapter-06-object-oriented-programming,python3 units.py,,Standard library,"km m
+km cm"
+6,Object-Oriented Programming,78,Shared lists,bags.py,chapter-06-object-oriented-programming,python3 bags.py,,Standard library,"['A'] []
+False"
+6,Object-Oriented Programming,79,Three kinds of methods,parse_meter.py,chapter-06-object-oriented-programming,python3 parse_meter.py,,Standard library,8 True
+6,Object-Oriented Programming,80,Computed properties,box_area.py,chapter-06-object-oriented-programming,python3 box_area.py,,Standard library,12 20
+6,Object-Oriented Programming,81,Inheritance,labels.py,chapter-06-object-oriented-programming,python3 labels.py,,Standard library,Size S Size L
+6,Object-Oriented Programming,82,Override a method,sale.py,chapter-06-object-oriented-programming,python3 sale.py,,Standard library,"Item
+Item!"
+6,Object-Oriented Programming,83,Method resolution order,route.py,chapter-06-object-oriented-programming,python3 route.py,,Standard library,LB LR
+6,Object-Oriented Programming,84,Composition,panel.py,chapter-06-object-oriented-programming,python3 panel.py,,Standard library,[Ready]
+6,Object-Oriented Programming,85,Duck typing,status.py,chapter-06-object-oriented-programming,python3 status.py,,Standard library,Ready Wait
+6,Object-Oriented Programming,86,Two ways to show an object,timer.py,chapter-06-object-oriented-programming,python3 timer.py,,Standard library,"7 min
+Timer(7)"
+6,Object-Oriented Programming,87,Define equality,seats_equal.py,chapter-06-object-oriented-programming,python3 seats_equal.py,,Standard library,True False
+6,Object-Oriented Programming,88,Data classes,coordinates.py,chapter-06-object-oriented-programming,python3 coordinates.py,,Standard library,"Point(x=2, y=3)
+True"
+7,"Modules, Packages & Libraries",89,"Modules, Packages & Libraries",subject.py,chapter-07-modules-packages-libraries,python3 subject.py,,Standard library,"New order
+email.message"
+7,"Modules, Packages & Libraries",90,Who calls your code?,sum_check.py,chapter-07-modules-packages-libraries,python3 sum_check.py,,Standard library,1 True
+7,"Modules, Packages & Libraries",91,Choose an import form,roots.py,chapter-07-modules-packages-libraries,python3 roots.py,,Standard library,"9.0
+False
+True"
+7,"Modules, Packages & Libraries",92,Keep names separate,math_names.py,chapter-07-modules-packages-libraries,python3 math_names.py,,Standard library,"4.0
+9
+4.0"
+7,"Modules, Packages & Libraries",93,Make a reusable module,converter.py,chapter-07-modules-packages-libraries,python3 converter.py,Keep both files together.,Standard library,300
+7,"Modules, Packages & Libraries",93,Make a reusable module,use.py,chapter-07-modules-packages-libraries,python3 use.py,Keep both files together.,Standard library,200
+7,"Modules, Packages & Libraries",94,Build a small package,units/length.py,chapter-07-modules-packages-libraries,python3 units/length.py,Keep the units folder beside measure.py.,Standard library,No direct output. Imported by measure.py.
+7,"Modules, Packages & Libraries",94,Build a small package,measure.py,chapter-07-modules-packages-libraries,python3 measure.py,Keep the units folder beside measure.py.,Standard library,150.0
+7,"Modules, Packages & Libraries",95,Which file wins?,locate.py,chapter-07-modules-packages-libraries,python3 locate.py,Avoid a local fractions.py.,Standard library,"fractions.py
+False"
+7,"Modules, Packages & Libraries",96,Create a virtual environment,where.py,chapter-07-modules-packages-libraries,python3 where.py,Use a virtual environment.,Standard library,True
+7,"Modules, Packages & Libraries",98,Install a package with pip,lexer.py,chapter-07-modules-packages-libraries,python3 lexer.py,,Pygments==2.19.1,"2.19.1
+Python"
+7,"Modules, Packages & Libraries",100,Fix a missing import,probe.py,chapter-07-modules-packages-libraries,python3 probe.py,Use a clean environment without Pygments.,Standard library,False
+8,Python Libraries at a Glance,101,Python Libraries at a Glance,daily.py,chapter-08-python-libraries-at-a-glance,python3 daily.py,,Standard library,"12
+4"
+8,Python Libraries at a Glance,102,Check a dated filename,report_day.py,chapter-08-python-libraries-at-a-glance,python3 report_day.py,,Standard library,2024-02-29
+8,Python Libraries at a Glance,103,Arrays and tables,order_counts.py,chapter-08-python-libraries-at-a-glance,python3 order_counts.py,,"numpy==2.3.5, pandas==2.2.3","4.0
+12
+4"
+8,Python Libraries at a Glance,104,Plot the daily counts,bars.py,chapter-08-python-libraries-at-a-glance,python3 bars.py,Use a new folder without orders.png.,matplotlib==3.10.8,Creates orders.png
+8,Python Libraries at a Glance,105,Call an API or build one?,response.py,chapter-08-python-libraries-at-a-glance,python3 response.py,,Standard library,4
+8,Python Libraries at a Glance,106,Query a local database,busy_days.py,chapter-08-python-libraries-at-a-glance,python3 busy_days.py,,Standard library,"Tue 4
+Wed 6"
+9,File Handling & Data Import/Export,109,File Handling & Data Import/Export,locate_file.py,chapter-09-file-handling-data-import-export,python3 locate_file.py,Keep data/notes.txt in place.,Standard library,"False
+notes.txt .txt
+True"
+9,File Handling & Data Import/Export,110,In memory and on disk,snapshot.py,chapter-09-file-handling-data-import-export,python3 snapshot.py,Start in a fresh practice folder.,Standard library,"sent
+packed"
+9,File Handling & Data Import/Export,111,Choose an open mode,log_status.py,chapter-09-file-handling-data-import-export,python3 log_status.py,Start in a fresh practice folder.,Standard library,"packed
+sent"
+9,File Handling & Data Import/Export,112,Text and line endings,endings.py,chapter-09-file-handling-data-import-export,python3 endings.py,Start in a fresh practice folder.,Standard library,"63 61 66 c3 a9 0d 0a
+'café\n'
+True"
+9,File Handling & Data Import/Export,113,Read a file in stages,days.py,chapter-09-file-handling-data-import-export,python3 days.py,Start in a fresh practice folder.,Standard library,"Day
+['Mon', 'Tue', 'Wed']
+''"
+9,File Handling & Data Import/Export,114,Stream a large file,stream_total.py,chapter-09-file-handling-data-import-export,python3 stream_total.py,Start in a fresh practice folder.,Standard library,"12
+6"
+9,File Handling & Data Import/Export,115,Read and write CSV rows,cart.py,chapter-09-file-handling-data-import-export,python3 cart.py,Start in a fresh practice folder.,Standard library,"['item', 'qty']
+['Tea, mint', '2'] 6"
+9,File Handling & Data Import/Export,116,Use CSV column names,named_rows.py,chapter-09-file-handling-data-import-export,python3 named_rows.py,Start in a fresh practice folder.,Standard library,"a,b
+True"
+9,File Handling & Data Import/Export,117,Read nested JSON,order_text.py,chapter-09-file-handling-data-import-export,python3 order_text.py,,Standard library,"2
+True
+[{""qty"": 2}]"
+9,File Handling & Data Import/Export,118,Save and reload JSON,order_file.py,chapter-09-file-handling-data-import-export,python3 order_file.py,Start in a fresh practice folder.,Standard library,"Café
+True"
+9,File Handling & Data Import/Export,119,Read an Excel workbook,read_stock.py,chapter-09-file-handling-data-import-export,python3 read_stock.py,Start in a fresh practice folder.,openpyxl==3.1.5,Pen 4
+9,File Handling & Data Import/Export,120,Save a workbook copy,count_stock.py,chapter-09-file-handling-data-import-export,python3 count_stock.py,Run read_stock.py first.,openpyxl==3.1.5,"stock.xlsx 4
+counted.xlsx 6"
+9,File Handling & Data Import/Export,121,Practice on a copy,practice.py,chapter-09-file-handling-data-import-export,python3 practice.py,,Standard library,"False True
+True False"
+9,File Handling & Data Import/Export,122,File access errors,read_note.py,chapter-09-file-handling-data-import-export,python3 read_note.py,,Standard library,Check the path
+9,File Handling & Data Import/Export,123,Validate CSV records,check_order.py,chapter-09-file-handling-data-import-export,python3 check_order.py,,Standard library,"{'item': 'pen', 'qty': 4}
+None"
+9,File Handling & Data Import/Export,124,Export orders to JSON,export_orders.py,chapter-09-file-handling-data-import-export,python3 export_orders.py,Keep orders.csv and check_order.py in place. Start in a fresh practice folder.,Standard library,"Rejected 2
+Saved 2"
+10,Errors & Exceptions,125,Errors & Exceptions,pack_count.py,chapter-10-errors-exceptions,python3 pack_count.py,,Standard library,"Full boxes 1
+Boxes needed 2"
+10,Errors & Exceptions,126,Read a traceback,share.py,chapter-10-errors-exceptions,python3 share.py,Expect the deliberate error.,Standard library,ZeroDivisionError: division by zero
+10,Errors & Exceptions,127,Identify the exception,integer_cases.py,chapter-10-errors-exceptions,python3 integer_cases.py,,Standard library,"4
+ValueError
+TypeError"
+10,Errors & Exceptions,128,Choose a recovery path,attempts.py,chapter-10-errors-exceptions,python3 attempts.py,,Standard library,"Quantity 4
+Attempt complete
+Enter a number
+Attempt complete"
+10,Errors & Exceptions,129,Let an exception travel,catalog_price.py,chapter-10-errors-exceptions,python3 catalog_price.py,,Standard library,"Missing code pad
+Choose another code"
+10,Errors & Exceptions,130,Validate a quantity,quantity.py,chapter-10-errors-exceptions,python3 quantity.py,,Standard library,"4
+Use 1 to 999"
+10,Errors & Exceptions,131,Keep the original cause,read_qty.py,chapter-10-errors-exceptions,python3 read_qty.py,Keep quantity.py beside this script.,Standard library,"Invalid qty
+ValueError"
+10,Errors & Exceptions,132,When is a default safe?,report_title.py,chapter-10-errors-exceptions,python3 report_title.py,,Standard library,"Orders
+Daily orders"
+11,Advanced Python,133,Advanced Python,even_squares.py,chapter-11-advanced-python,python3 even_squares.py,,Standard library,"[0, 4, 16]
+True"
+11,Advanced Python,134,Choose the result type,scan_prices.py,chapter-11-advanced-python,python3 scan_prices.py,,Standard library,"['A', 'B', 'A']
+['A', 'B']
+{'A': 5, 'B': 7}"
+11,Advanced Python,135,Iterable or iterator?,two_readers.py,chapter-11-advanced-python,python3 two_readers.py,,Standard library,"2
+5
+End
+2
+True"
+11,Advanced Python,136,Stop at a sentinel,byte_chunks.py,chapter-11-advanced-python,python3 byte_chunks.py,,Standard library,"0
+b'AB'
+[b'CD', b'E']
+Done"
+11,Advanced Python,137,Pause at yield,running_sum.py,chapter-11-advanced-python,python3 running_sum.py,,Standard library,"3
+[8, 10]
+[]"
+11,Advanced Python,138,Consume a generator,square_stream.py,chapter-11-advanced-python,python3 square_stream.py,,Standard library,"4
+25
+0
+29"
+11,Advanced Python,139,How closures work,currency_labels.py,chapter-11-advanced-python,python3 currency_labels.py,,Standard library,"8 EUR
+8 USD
+12 EUR"
+11,Advanced Python,140,Wrap a function,logged_call.py,chapter-11-advanced-python,python3 logged_call.py,,Standard library,"double
+Start
+End
+8"
+11,Advanced Python,141,Enter and exit a block,block_exit.py,chapter-11-advanced-python,python3 block_exit.py,,Standard library,"Enter
+Exit
+Enter
+Exit
+Bad row"
+11,Advanced Python,142,Release a resource,hold_seat.py,chapter-11-advanced-python,python3 hold_seat.py,,Standard library,"True
+Canceled
+set()"
+11,Advanced Python,143,Read a type hint,best_score.py,chapter-11-advanced-python,python3 best_score.py,,Standard library,"Best 8
+No scores
+Best 0"
+11,Advanced Python,144,Optional keys and values,shipment_keys.py,chapter-11-advanced-python,python3 shipment_keys.py,,Standard library,"True
+None
+False
+No note"
+11,Advanced Python,146,Run two coroutines,gather_labels.py,chapter-11-advanced-python,python3 gather_labels.py,,Standard library,"['Box A', 'Box B']"
+12,Debugging & Testing,147,Debugging & Testing,missing_label.py,chapter-12-debugging-testing,python3 missing_label.py,,Standard library,"[1, 2] False
+[1, 2, 3] True"
+12,Debugging & Testing,148,Pause with pdb,bin_labels.py,chapter-12-debugging-testing,python3 bin_labels.py,See the chapter guide for pdb commands.,Standard library,"[1, 2]"
+12,Debugging & Testing,149,Assertions and input,shop_cost.py,chapter-12-debugging-testing,python3 shop_cost.py,,Standard library,"0
+Invalid count"
+12,Debugging & Testing,150,Test with unittest,test_cost.py,chapter-12-debugging-testing,python3 -m unittest test_cost,Keep shop_cost.py in the same folder.,Standard library,"3 tests, OK"
+12,Debugging & Testing,151,Test cases with pytest,test_orders.py,chapter-12-debugging-testing,python3 -m pytest -q test_orders.py,Keep shop_cost.py in the same folder.,pytest==8.4.2,4 passed
+12,Debugging & Testing,152,Choose a log level,import_log.py,chapter-12-debugging-testing,python3 import_log.py,,Standard library,WARNING Skipped row 7
+12,Debugging & Testing,153,Check a log message,test_log.py,chapter-12-debugging-testing,python3 -m unittest test_log,,Standard library,"1 test, OK"
+12,Debugging & Testing,154,Refactor a discount,sale_prices.py,chapter-12-debugging-testing,python3 sale_prices.py,,Standard library,"[1080, 765]
+True"
+12,Debugging & Testing,155,Validate incoming data,order_qty.py,chapter-12-debugging-testing,python3 order_qty.py,,Standard library,3
+12,Debugging & Testing,156,Check a dependency,check_version.py,chapter-12-debugging-testing,python3 check_version.py,,pytest==8.4.2,8.4.2
+13,Cheat Sheets & Interview Q&A,157,Cheat Sheets & Interview Q&A,empty_rack.py,chapter-13-cheat-sheets-interview-qa,python3 empty_rack.py,,Standard library,Rack 2 is empty
+13,Cheat Sheets & Interview Q&A,158,Operators at a glance,group_terms.py,chapter-13-cheat-sheets-interview-qa,python3 group_terms.py,,Standard library,"10 18
+-3 2 -7"
+13,Cheat Sheets & Interview Q&A,159,Common built-ins,pair_counts.py,chapter-13-cheat-sheets-interview-qa,python3 pair_counts.py,,Standard library,"A 4
+C 7"
+13,Cheat Sheets & Interview Q&A,160,String operations,color_fields.py,chapter-13-cheat-sheets-interview-qa,python3 color_fields.py,,Standard library,"['red', '', 'tan']
+red||tan"
+13,Cheat Sheets & Interview Q&A,161,Collection methods,unique_bins.py,chapter-13-cheat-sheets-interview-qa,python3 unique_bins.py,,Standard library,"[1, 2, 3]
+[3, 1]"
+13,Cheat Sheets & Interview Q&A,162,Calls and methods,ticket_bill.py,chapter-13-cheat-sheets-interview-qa,python3 ticket_bill.py,,Standard library,"11
+10"
+13,Cheat Sheets & Interview Q&A,163,Imports and files,row_stream.py,chapter-13-cheat-sheets-interview-qa,python3 row_stream.py,,Standard library,7
+13,Cheat Sheets & Interview Q&A,164,Find the failing step,qty_errors.py,chapter-13-cheat-sheets-interview-qa,python3 qty_errors.py,,Standard library,"Missing
+Bad text
+0"
+13,Cheat Sheets & Interview Q&A,165,Q&A on shared data,shared_shelf.py,chapter-13-cheat-sheets-interview-qa,python3 shared_shelf.py,,Standard library,"[['A', 'B']]
+[['A', 'B'], ['C']]
+False True"
+13,Cheat Sheets & Interview Q&A,166,Q&A on scope and flow,first_reading.py,chapter-13-cheat-sheets-interview-qa,python3 first_reading.py,,Standard library,"0 9
+missing"
+13,Cheat Sheets & Interview Q&A,167,Q&A on objects and imports,ballot_boxes.py,chapter-13-cheat-sheets-interview-qa,python3 ballot_boxes.py,,Standard library,"1 0
+False"
+13,Cheat Sheets & Interview Q&A,168,Q&A on a failed read,stopped_stream.py,chapter-13-cheat-sheets-interview-qa,python3 stopped_stream.py,,Standard library,"3
+Bad line
+True Done"

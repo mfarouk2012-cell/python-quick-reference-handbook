@@ -1,0 +1,1130 @@
+[
+  {
+    "chapter": 1,
+    "page": 9,
+    "topic": "Python Fundamentals",
+    "path": "chapter-01-python-fundamentals/convert.py",
+    "stdout": "68 F\n"
+  },
+  {
+    "chapter": 1,
+    "page": 10,
+    "topic": "How a script runs",
+    "path": "chapter-01-python-fundamentals/trace.py",
+    "stdout": "Start\nItems: 12\n"
+  },
+  {
+    "chapter": 1,
+    "page": 13,
+    "topic": "Syntax and indentation",
+    "path": "chapter-01-python-fundamentals/ship.py",
+    "stdout": "Ship\n"
+  },
+  {
+    "chapter": 1,
+    "page": 14,
+    "topic": "Names, comments and style",
+    "path": "chapter-01-python-fundamentals/label.py",
+    "stdout": "#3\n"
+  },
+  {
+    "chapter": 1,
+    "page": 15,
+    "topic": "Input and output",
+    "path": "chapter-01-python-fundamentals/order.py",
+    "stdout": "Quantity: Unit price: Total: 12\n",
+    "stdin": "3\n4\n",
+    "transcript": "Quantity: 3\nUnit price: 4\nTotal: 12\n"
+  },
+  {
+    "chapter": 1,
+    "page": 16,
+    "topic": "Command-line arguments",
+    "path": "chapter-01-python-fundamentals/total.py",
+    "stdout": "Total: 12\n",
+    "args": [
+      "3",
+      "4"
+    ]
+  },
+  {
+    "chapter": 2,
+    "page": 17,
+    "topic": "Variables & Data Types",
+    "path": "chapter-02-variables-data-types/names.py",
+    "stdout": "9 7\n"
+  },
+  {
+    "chapter": 2,
+    "page": 18,
+    "topic": "Unpacking values",
+    "path": "chapter-02-variables-data-types/range_ends.py",
+    "stdout": "2 5\n5 2\n"
+  },
+  {
+    "chapter": 2,
+    "page": 19,
+    "topic": "Numbers and missing values",
+    "path": "chapter-02-variables-data-types/readings.py",
+    "stdout": "False True\n5.0\n"
+  },
+  {
+    "chapter": 2,
+    "page": 20,
+    "topic": "Inspect a type",
+    "path": "chapter-02-variables-data-types/inspect_values.py",
+    "stdout": "int\nfloat\ncomplex\nbool\nNoneType\nTrue\n"
+  },
+  {
+    "chapter": 2,
+    "page": 21,
+    "topic": "Conversion and truth",
+    "path": "chapter-02-variables-data-types/count.py",
+    "stdout": "True\nFalse\n43\n"
+  },
+  {
+    "chapter": 2,
+    "page": 22,
+    "topic": "Precision and rounding",
+    "path": "chapter-02-variables-data-types/tenths.py",
+    "stdout": "0.30000000000000004\nTrue\n0.3\n"
+  },
+  {
+    "chapter": 2,
+    "page": 23,
+    "topic": "Strings and Unicode",
+    "path": "chapter-02-variables-data-types/accents.py",
+    "stdout": "1 2\nFalse\nTrue\n"
+  },
+  {
+    "chapter": 2,
+    "page": 24,
+    "topic": "Indexing and slicing",
+    "path": "chapter-02-variables-data-types/orbit.py",
+    "stdout": "t\nrbi\ntibro\n"
+  },
+  {
+    "chapter": 2,
+    "page": 25,
+    "topic": "Cleaning a string",
+    "path": "chapter-02-variables-data-types/label_text.py",
+    "stdout": "red?\n'  Red!  '\n"
+  },
+  {
+    "chapter": 2,
+    "page": 26,
+    "topic": "Search, split and join",
+    "path": "chapter-02-variables-data-types/colors.py",
+    "stdout": "['red', 'blue']\nred/blue\n"
+  },
+  {
+    "chapter": 2,
+    "page": 27,
+    "topic": "Formatting text",
+    "path": "chapter-02-variables-data-types/receipt.py",
+    "stdout": "Total: 12.50\nQty: 003\nPaid: yes\n12.5\n"
+  },
+  {
+    "chapter": 2,
+    "page": 28,
+    "topic": "Text and bytes",
+    "path": "chapter-02-variables-data-types/cafe.py",
+    "stdout": "4 5\n63 61 66 c3 a9\nTrue\n"
+  },
+  {
+    "chapter": 3,
+    "page": 29,
+    "topic": "Operators & Control Flow",
+    "path": "chapter-03-operators-control-flow/boxes.py",
+    "stdout": "2 1\n-3 2\n"
+  },
+  {
+    "chapter": 3,
+    "page": 30,
+    "topic": "Operator precedence",
+    "path": "chapter-03-operators-control-flow/points.py",
+    "stdout": "14\n20\n"
+  },
+  {
+    "chapter": 3,
+    "page": 31,
+    "topic": "Equality and identity",
+    "path": "chapter-03-operators-control-flow/lists.py",
+    "stdout": "True False True\n[4, 7, 9] [4, 7]\n"
+  },
+  {
+    "chapter": 3,
+    "page": 32,
+    "topic": "Short-circuit logic",
+    "path": "chapter-03-operators-control-flow/average.py",
+    "stdout": "0 False\n3 True\n6 False\n"
+  },
+  {
+    "chapter": 3,
+    "page": 33,
+    "topic": "Bitwise operators",
+    "path": "chapter-03-operators-control-flow/flags.py",
+    "stdout": "2\n010\n"
+  },
+  {
+    "chapter": 3,
+    "page": 34,
+    "topic": "Choosing a branch",
+    "path": "chapter-03-operators-control-flow/delivery.py",
+    "stdout": "0\n"
+  },
+  {
+    "chapter": 3,
+    "page": 35,
+    "topic": "Conditional expressions",
+    "path": "chapter-03-operators-control-flow/pickup.py",
+    "stdout": "5\n"
+  },
+  {
+    "chapter": 3,
+    "page": 36,
+    "topic": "Matching a pattern",
+    "path": "chapter-03-operators-control-flow/command.py",
+    "stdout": "Move 2\n"
+  },
+  {
+    "chapter": 3,
+    "page": 37,
+    "topic": "Guards on a match",
+    "path": "chapter-03-operators-control-flow/steps.py",
+    "stdout": "Invalid step\n"
+  },
+  {
+    "chapter": 3,
+    "page": 38,
+    "topic": "Loops and ranges",
+    "path": "chapter-03-operators-control-flow/even_numbers.py",
+    "stdout": "[2, 4, 6]\n12\n"
+  },
+  {
+    "chapter": 3,
+    "page": 39,
+    "topic": "Number and pair items",
+    "path": "chapter-03-operators-control-flow/scores.py",
+    "stdout": "1 A 8\n2 B 5\n"
+  },
+  {
+    "chapter": 3,
+    "page": 40,
+    "topic": "Controlling a while loop",
+    "path": "chapter-03-operators-control-flow/countdown.py",
+    "stdout": "4\n2\n"
+  },
+  {
+    "chapter": 3,
+    "page": 41,
+    "topic": "When a loop finishes",
+    "path": "chapter-03-operators-control-flow/search.py",
+    "stdout": "Found 7\n"
+  },
+  {
+    "chapter": 3,
+    "page": 42,
+    "topic": "Nested loops",
+    "path": "chapter-03-operators-control-flow/seats.py",
+    "stdout": "1 full\n2 2\n3 1\n"
+  },
+  {
+    "chapter": 4,
+    "page": 43,
+    "topic": "Collections",
+    "path": "chapter-04-collections/list_readings.py",
+    "stdout": "3 9\n[3, 8, 9]\n"
+  },
+  {
+    "chapter": 4,
+    "page": 44,
+    "topic": "Slices and updates",
+    "path": "chapter-04-collections/slices.py",
+    "stdout": "[3, 7, 8, 9]\n[3, 6, 9]\n"
+  },
+  {
+    "chapter": 4,
+    "page": 45,
+    "topic": "List methods",
+    "path": "chapter-04-collections/add_items.py",
+    "stdout": "[1, [2, 3]] 2\n[1, 2, 3] 3\n"
+  },
+  {
+    "chapter": 4,
+    "page": 46,
+    "topic": "Sort and delete",
+    "path": "chapter-04-collections/fruit.py",
+    "stdout": "['fig', 'pear', 'plum']\n['pear', 'fig', 'plum']\n['fig', 'pear', 'plum'] None\n"
+  },
+  {
+    "chapter": 4,
+    "page": 47,
+    "topic": "Tuples",
+    "path": "chapter-04-collections/single.py",
+    "stdout": "(7,) 1\n7 int\n"
+  },
+  {
+    "chapter": 4,
+    "page": 48,
+    "topic": "Pack and unpack",
+    "path": "chapter-04-collections/point.py",
+    "stdout": "3 4\n('A', [3, 4, 5])\n"
+  },
+  {
+    "chapter": 4,
+    "page": 49,
+    "topic": "Dictionary lookups",
+    "path": "chapter-04-collections/stock.py",
+    "stdout": "4\n0\nFalse\n"
+  },
+  {
+    "chapter": 4,
+    "page": 50,
+    "topic": "Iterate over a dictionary",
+    "path": "chapter-04-collections/products.py",
+    "stdout": "pen 4\nbag 1\npad 2\n7\n"
+  },
+  {
+    "chapter": 4,
+    "page": 51,
+    "topic": "Update a dictionary",
+    "path": "chapter-04-collections/restock.py",
+    "stdout": "0 1\n0 2\n{'pen': 6, 'pad': 0}\n"
+  },
+  {
+    "chapter": 4,
+    "page": 52,
+    "topic": "Merge and read nested data",
+    "path": "chapter-04-collections/merge.py",
+    "stdout": "2 3\n{'x': 1}\n"
+  },
+  {
+    "chapter": 4,
+    "page": 53,
+    "topic": "Sets and frozensets",
+    "path": "chapter-04-collections/tags.py",
+    "stdout": "['a', 'b', 'c']\n2 False\n"
+  },
+  {
+    "chapter": 4,
+    "page": 54,
+    "topic": "Set operations",
+    "path": "chapter-04-collections/groups.py",
+    "stdout": "True\n[1, 2, 3, 4]\n[1, 3]\n"
+  },
+  {
+    "chapter": 4,
+    "page": 55,
+    "topic": "Two names, one list",
+    "path": "chapter-04-collections/alias.py",
+    "stdout": "[3, 8] True\n[3, 8] [0]\n"
+  },
+  {
+    "chapter": 4,
+    "page": 56,
+    "topic": "Shallow and deep copies",
+    "path": "chapter-04-collections/copies.py",
+    "stdout": "[[8]] [[8]] [[3]]\nTrue\n"
+  },
+  {
+    "chapter": 4,
+    "page": 57,
+    "topic": "Choose a collection",
+    "path": "chapter-04-collections/catalog.py",
+    "stdout": "4 2\nsale 4\n"
+  },
+  {
+    "chapter": 4,
+    "page": 58,
+    "topic": "Which keys work?",
+    "path": "chapter-04-collections/seats_map.py",
+    "stdout": "window\n2\n"
+  },
+  {
+    "chapter": 4,
+    "page": 59,
+    "topic": "Count and group items",
+    "path": "chapter-04-collections/counts.py",
+    "stdout": "2 0\n{'a': 2, 'b': 1}\n"
+  },
+  {
+    "chapter": 4,
+    "page": 60,
+    "topic": "Stacks and queues",
+    "path": "chapter-04-collections/waiting.py",
+    "stdout": "A\nC\n['B']\n"
+  },
+  {
+    "chapter": 5,
+    "page": 61,
+    "topic": "Functions",
+    "path": "chapter-05-functions/area.py",
+    "stdout": "12\n22\n"
+  },
+  {
+    "chapter": 5,
+    "page": 62,
+    "topic": "Print or return?",
+    "path": "chapter-05-functions/portions.py",
+    "stdout": "7\nNone\n2 1\n"
+  },
+  {
+    "chapter": 5,
+    "page": 63,
+    "topic": "Arguments and defaults",
+    "path": "chapter-05-functions/shipping.py",
+    "stdout": "6\n10\n10\n"
+  },
+  {
+    "chapter": 5,
+    "page": 64,
+    "topic": "A fresh list for each call",
+    "path": "chapter-05-functions/pack.py",
+    "stdout": "['A']\n['B']\n"
+  },
+  {
+    "chapter": 5,
+    "page": 65,
+    "topic": "Parameter kinds",
+    "path": "chapter-05-functions/ticket.py",
+    "stdout": "('A', 1, False)\n('B', 2, True)\n"
+  },
+  {
+    "chapter": 5,
+    "page": 66,
+    "topic": "Unpack a call",
+    "path": "chapter-05-functions/scaled.py",
+    "stdout": "24\n24\n"
+  },
+  {
+    "chapter": 5,
+    "page": 67,
+    "topic": "Collect extra arguments",
+    "path": "chapter-05-functions/totals.py",
+    "stdout": "12\n12 kg\n"
+  },
+  {
+    "chapter": 5,
+    "page": 68,
+    "topic": "Forward a call",
+    "path": "chapter-05-functions/report.py",
+    "stdout": "Total 12\n"
+  },
+  {
+    "chapter": 5,
+    "page": 69,
+    "topic": "Where names live",
+    "path": "chapter-05-functions/names_local.py",
+    "stdout": "10\n3\n"
+  },
+  {
+    "chapter": 5,
+    "page": 70,
+    "topic": "Closures",
+    "path": "chapter-05-functions/multiply.py",
+    "stdout": "10 15\n"
+  },
+  {
+    "chapter": 5,
+    "page": 71,
+    "topic": "Functions as values",
+    "path": "chapter-05-functions/scores_key.py",
+    "stdout": "[('B', 3), ('A', 8)]\nTrue False\n"
+  },
+  {
+    "chapter": 5,
+    "page": 72,
+    "topic": "Filter and transform",
+    "path": "chapter-05-functions/even_twice.py",
+    "stdout": "[4, 8]\n[]\n"
+  },
+  {
+    "chapter": 5,
+    "page": 73,
+    "topic": "Docstrings and type hints",
+    "path": "chapter-05-functions/twice.py",
+    "stdout": "Return twice the input.\n12\nhaha\n"
+  },
+  {
+    "chapter": 5,
+    "page": 74,
+    "topic": "Recursion and the call stack",
+    "path": "chapter-05-functions/factorial.py",
+    "stdout": "1 24\n"
+  },
+  {
+    "chapter": 6,
+    "page": 75,
+    "topic": "Object-Oriented Programming",
+    "path": "chapter-06-object-oriented-programming/meters.py",
+    "stdout": "3 8\nFalse\n"
+  },
+  {
+    "chapter": 6,
+    "page": 76,
+    "topic": "How methods receive self",
+    "path": "chapter-06-object-oriented-programming/advance.py",
+    "stdout": "5 None\n"
+  },
+  {
+    "chapter": 6,
+    "page": 77,
+    "topic": "Class and instance data",
+    "path": "chapter-06-object-oriented-programming/units.py",
+    "stdout": "km m\nkm cm\n"
+  },
+  {
+    "chapter": 6,
+    "page": 78,
+    "topic": "Shared lists",
+    "path": "chapter-06-object-oriented-programming/bags.py",
+    "stdout": "['A'] []\nFalse\n"
+  },
+  {
+    "chapter": 6,
+    "page": 79,
+    "topic": "Three kinds of methods",
+    "path": "chapter-06-object-oriented-programming/parse_meter.py",
+    "stdout": "8 True\n"
+  },
+  {
+    "chapter": 6,
+    "page": 80,
+    "topic": "Computed properties",
+    "path": "chapter-06-object-oriented-programming/box_area.py",
+    "stdout": "12 20\n"
+  },
+  {
+    "chapter": 6,
+    "page": 81,
+    "topic": "Inheritance",
+    "path": "chapter-06-object-oriented-programming/labels.py",
+    "stdout": "Size S Size L\n"
+  },
+  {
+    "chapter": 6,
+    "page": 82,
+    "topic": "Override a method",
+    "path": "chapter-06-object-oriented-programming/sale.py",
+    "stdout": "Item\nItem!\n"
+  },
+  {
+    "chapter": 6,
+    "page": 83,
+    "topic": "Method resolution order",
+    "path": "chapter-06-object-oriented-programming/route.py",
+    "stdout": "LB LR\n"
+  },
+  {
+    "chapter": 6,
+    "page": 84,
+    "topic": "Composition",
+    "path": "chapter-06-object-oriented-programming/panel.py",
+    "stdout": "[Ready]\n"
+  },
+  {
+    "chapter": 6,
+    "page": 85,
+    "topic": "Duck typing",
+    "path": "chapter-06-object-oriented-programming/status.py",
+    "stdout": "Ready Wait\n"
+  },
+  {
+    "chapter": 6,
+    "page": 86,
+    "topic": "Two ways to show an object",
+    "path": "chapter-06-object-oriented-programming/timer.py",
+    "stdout": "7 min\nTimer(7)\n"
+  },
+  {
+    "chapter": 6,
+    "page": 87,
+    "topic": "Define equality",
+    "path": "chapter-06-object-oriented-programming/seats_equal.py",
+    "stdout": "True False\n"
+  },
+  {
+    "chapter": 6,
+    "page": 88,
+    "topic": "Data classes",
+    "path": "chapter-06-object-oriented-programming/coordinates.py",
+    "stdout": "Point(x=2, y=3)\nTrue\n"
+  },
+  {
+    "chapter": 7,
+    "page": 89,
+    "topic": "Modules, Packages & Libraries",
+    "path": "chapter-07-modules-packages-libraries/subject.py",
+    "stdout": "New order\nemail.message\n"
+  },
+  {
+    "chapter": 7,
+    "page": 90,
+    "topic": "Who calls your code?",
+    "path": "chapter-07-modules-packages-libraries/sum_check.py",
+    "stdout": "1 True\n"
+  },
+  {
+    "chapter": 7,
+    "page": 91,
+    "topic": "Choose an import form",
+    "path": "chapter-07-modules-packages-libraries/roots.py",
+    "stdout": "9.0\nFalse\nTrue\n"
+  },
+  {
+    "chapter": 7,
+    "page": 92,
+    "topic": "Keep names separate",
+    "path": "chapter-07-modules-packages-libraries/math_names.py",
+    "stdout": "4.0\n9\n4.0\n"
+  },
+  {
+    "chapter": 7,
+    "page": 93,
+    "topic": "Make a reusable module",
+    "path": "chapter-07-modules-packages-libraries/converter.py",
+    "stdout": "300\n"
+  },
+  {
+    "chapter": 7,
+    "page": 93,
+    "topic": "Make a reusable module",
+    "path": "chapter-07-modules-packages-libraries/use.py",
+    "stdout": "200\n"
+  },
+  {
+    "chapter": 7,
+    "page": 94,
+    "topic": "Build a small package",
+    "path": "chapter-07-modules-packages-libraries/units/length.py",
+    "stdout": "",
+    "mode": "module"
+  },
+  {
+    "chapter": 7,
+    "page": 94,
+    "topic": "Build a small package",
+    "path": "chapter-07-modules-packages-libraries/measure.py",
+    "stdout": "150.0\n"
+  },
+  {
+    "chapter": 7,
+    "page": 95,
+    "topic": "Which file wins?",
+    "path": "chapter-07-modules-packages-libraries/locate.py",
+    "stdout": "fractions.py\nFalse\n"
+  },
+  {
+    "chapter": 7,
+    "page": 96,
+    "topic": "Create a virtual environment",
+    "path": "chapter-07-modules-packages-libraries/where.py",
+    "stdout": "True\n",
+    "mode": "venv"
+  },
+  {
+    "chapter": 7,
+    "page": 98,
+    "topic": "Install a package with pip",
+    "path": "chapter-07-modules-packages-libraries/lexer.py",
+    "stdout": "2.19.1\nPython\n",
+    "packages": [
+      "Pygments==2.19.1"
+    ]
+  },
+  {
+    "chapter": 7,
+    "page": 100,
+    "topic": "Fix a missing import",
+    "path": "chapter-07-modules-packages-libraries/probe.py",
+    "stdout": "False\n",
+    "mode": "probe"
+  },
+  {
+    "chapter": 8,
+    "page": 101,
+    "topic": "Python Libraries at a Glance",
+    "path": "chapter-08-python-libraries-at-a-glance/daily.py",
+    "stdout": "12\n4\n"
+  },
+  {
+    "chapter": 8,
+    "page": 102,
+    "topic": "Check a dated filename",
+    "path": "chapter-08-python-libraries-at-a-glance/report_day.py",
+    "stdout": "2024-02-29\n"
+  },
+  {
+    "chapter": 8,
+    "page": 103,
+    "topic": "Arrays and tables",
+    "path": "chapter-08-python-libraries-at-a-glance/order_counts.py",
+    "stdout": "4.0\n12\n4\n",
+    "packages": [
+      "numpy==2.3.5",
+      "pandas==2.2.3"
+    ]
+  },
+  {
+    "chapter": 8,
+    "page": 104,
+    "topic": "Plot the daily counts",
+    "path": "chapter-08-python-libraries-at-a-glance/bars.py",
+    "stdout": "",
+    "packages": [
+      "matplotlib==3.10.8"
+    ],
+    "mode": "plot"
+  },
+  {
+    "chapter": 8,
+    "page": 105,
+    "topic": "Call an API or build one?",
+    "path": "chapter-08-python-libraries-at-a-glance/response.py",
+    "stdout": "4\n"
+  },
+  {
+    "chapter": 8,
+    "page": 106,
+    "topic": "Query a local database",
+    "path": "chapter-08-python-libraries-at-a-glance/busy_days.py",
+    "stdout": "Tue 4\nWed 6\n"
+  },
+  {
+    "chapter": 9,
+    "page": 109,
+    "topic": "File Handling & Data Import/Export",
+    "path": "chapter-09-file-handling-data-import-export/locate_file.py",
+    "stdout": "False\nnotes.txt .txt\nTrue\n"
+  },
+  {
+    "chapter": 9,
+    "page": 110,
+    "topic": "In memory and on disk",
+    "path": "chapter-09-file-handling-data-import-export/snapshot.py",
+    "stdout": "sent\npacked\n"
+  },
+  {
+    "chapter": 9,
+    "page": 111,
+    "topic": "Choose an open mode",
+    "path": "chapter-09-file-handling-data-import-export/log_status.py",
+    "stdout": "packed\nsent\n"
+  },
+  {
+    "chapter": 9,
+    "page": 112,
+    "topic": "Text and line endings",
+    "path": "chapter-09-file-handling-data-import-export/endings.py",
+    "stdout": "63 61 66 c3 a9 0d 0a\n'café\\n'\nTrue\n"
+  },
+  {
+    "chapter": 9,
+    "page": 113,
+    "topic": "Read a file in stages",
+    "path": "chapter-09-file-handling-data-import-export/days.py",
+    "stdout": "Day\n['Mon', 'Tue', 'Wed']\n''\n"
+  },
+  {
+    "chapter": 9,
+    "page": 114,
+    "topic": "Stream a large file",
+    "path": "chapter-09-file-handling-data-import-export/stream_total.py",
+    "stdout": "12\n6\n"
+  },
+  {
+    "chapter": 9,
+    "page": 115,
+    "topic": "Read and write CSV rows",
+    "path": "chapter-09-file-handling-data-import-export/cart.py",
+    "stdout": "['item', 'qty']\n['Tea, mint', '2'] 6\n"
+  },
+  {
+    "chapter": 9,
+    "page": 116,
+    "topic": "Use CSV column names",
+    "path": "chapter-09-file-handling-data-import-export/named_rows.py",
+    "stdout": "a,b\nTrue\n"
+  },
+  {
+    "chapter": 9,
+    "page": 117,
+    "topic": "Read nested JSON",
+    "path": "chapter-09-file-handling-data-import-export/order_text.py",
+    "stdout": "2\nTrue\n[{\"qty\": 2}]\n"
+  },
+  {
+    "chapter": 9,
+    "page": 118,
+    "topic": "Save and reload JSON",
+    "path": "chapter-09-file-handling-data-import-export/order_file.py",
+    "stdout": "Café\nTrue\n"
+  },
+  {
+    "chapter": 9,
+    "page": 119,
+    "topic": "Read an Excel workbook",
+    "path": "chapter-09-file-handling-data-import-export/read_stock.py",
+    "stdout": "Pen 4\n",
+    "packages": [
+      "openpyxl==3.1.5"
+    ]
+  },
+  {
+    "chapter": 9,
+    "page": 120,
+    "topic": "Save a workbook copy",
+    "path": "chapter-09-file-handling-data-import-export/count_stock.py",
+    "stdout": "stock.xlsx 4\ncounted.xlsx 6\n",
+    "packages": [
+      "openpyxl==3.1.5"
+    ],
+    "setup": "read_stock.py"
+  },
+  {
+    "chapter": 9,
+    "page": 121,
+    "topic": "Practice on a copy",
+    "path": "chapter-09-file-handling-data-import-export/practice.py",
+    "stdout": "False True\nTrue False\n"
+  },
+  {
+    "chapter": 9,
+    "page": 122,
+    "topic": "File access errors",
+    "path": "chapter-09-file-handling-data-import-export/read_note.py",
+    "stdout": "Check the path\n"
+  },
+  {
+    "chapter": 9,
+    "page": 123,
+    "topic": "Validate CSV records",
+    "path": "chapter-09-file-handling-data-import-export/check_order.py",
+    "stdout": "{'item': 'pen', 'qty': 4}\nNone\n"
+  },
+  {
+    "chapter": 9,
+    "page": 124,
+    "topic": "Export orders to JSON",
+    "path": "chapter-09-file-handling-data-import-export/export_orders.py",
+    "stdout": "Rejected 2\nSaved 2\n"
+  },
+  {
+    "chapter": 10,
+    "page": 125,
+    "topic": "Errors & Exceptions",
+    "path": "chapter-10-errors-exceptions/pack_count.py",
+    "stdout": "Full boxes 1\nBoxes needed 2\n"
+  },
+  {
+    "chapter": 10,
+    "page": 126,
+    "topic": "Read a traceback",
+    "path": "chapter-10-errors-exceptions/share.py",
+    "stdout": "",
+    "mode": "traceback",
+    "traceback": "Traceback (most recent call last):\n  File \"share.py\", line 7, in <module>\n    print(quote())\n  File \"share.py\", line 5, in quote\n    return share(12, 0)\n  File \"share.py\", line 2, in share\n    return total / people\nZeroDivisionError: division by zero\n"
+  },
+  {
+    "chapter": 10,
+    "page": 127,
+    "topic": "Identify the exception",
+    "path": "chapter-10-errors-exceptions/integer_cases.py",
+    "stdout": "4\nValueError\nTypeError\n"
+  },
+  {
+    "chapter": 10,
+    "page": 128,
+    "topic": "Choose a recovery path",
+    "path": "chapter-10-errors-exceptions/attempts.py",
+    "stdout": "Quantity 4\nAttempt complete\nEnter a number\nAttempt complete\n"
+  },
+  {
+    "chapter": 10,
+    "page": 129,
+    "topic": "Let an exception travel",
+    "path": "chapter-10-errors-exceptions/catalog_price.py",
+    "stdout": "Missing code pad\nChoose another code\n"
+  },
+  {
+    "chapter": 10,
+    "page": 130,
+    "topic": "Validate a quantity",
+    "path": "chapter-10-errors-exceptions/quantity.py",
+    "stdout": "4\nUse 1 to 999\n"
+  },
+  {
+    "chapter": 10,
+    "page": 131,
+    "topic": "Keep the original cause",
+    "path": "chapter-10-errors-exceptions/read_qty.py",
+    "stdout": "Invalid qty\nValueError\n"
+  },
+  {
+    "chapter": 10,
+    "page": 132,
+    "topic": "When is a default safe?",
+    "path": "chapter-10-errors-exceptions/report_title.py",
+    "stdout": "Orders\nDaily orders\n"
+  },
+  {
+    "chapter": 11,
+    "page": 133,
+    "topic": "Advanced Python",
+    "path": "chapter-11-advanced-python/even_squares.py",
+    "stdout": "[0, 4, 16]\nTrue\n"
+  },
+  {
+    "chapter": 11,
+    "page": 134,
+    "topic": "Choose the result type",
+    "path": "chapter-11-advanced-python/scan_prices.py",
+    "stdout": "['A', 'B', 'A']\n['A', 'B']\n{'A': 5, 'B': 7}\n"
+  },
+  {
+    "chapter": 11,
+    "page": 135,
+    "topic": "Iterable or iterator?",
+    "path": "chapter-11-advanced-python/two_readers.py",
+    "stdout": "2\n5\nEnd\n2\nTrue\n"
+  },
+  {
+    "chapter": 11,
+    "page": 136,
+    "topic": "Stop at a sentinel",
+    "path": "chapter-11-advanced-python/byte_chunks.py",
+    "stdout": "0\nb'AB'\n[b'CD', b'E']\nDone\n"
+  },
+  {
+    "chapter": 11,
+    "page": 137,
+    "topic": "Pause at yield",
+    "path": "chapter-11-advanced-python/running_sum.py",
+    "stdout": "3\n[8, 10]\n[]\n"
+  },
+  {
+    "chapter": 11,
+    "page": 138,
+    "topic": "Consume a generator",
+    "path": "chapter-11-advanced-python/square_stream.py",
+    "stdout": "4\n25\n0\n29\n"
+  },
+  {
+    "chapter": 11,
+    "page": 139,
+    "topic": "How closures work",
+    "path": "chapter-11-advanced-python/currency_labels.py",
+    "stdout": "8 EUR\n8 USD\n12 EUR\n"
+  },
+  {
+    "chapter": 11,
+    "page": 140,
+    "topic": "Wrap a function",
+    "path": "chapter-11-advanced-python/logged_call.py",
+    "stdout": "double\nStart\nEnd\n8\n"
+  },
+  {
+    "chapter": 11,
+    "page": 141,
+    "topic": "Enter and exit a block",
+    "path": "chapter-11-advanced-python/block_exit.py",
+    "stdout": "Enter\nExit\nEnter\nExit\nBad row\n"
+  },
+  {
+    "chapter": 11,
+    "page": 142,
+    "topic": "Release a resource",
+    "path": "chapter-11-advanced-python/hold_seat.py",
+    "stdout": "True\nCanceled\nset()\n"
+  },
+  {
+    "chapter": 11,
+    "page": 143,
+    "topic": "Read a type hint",
+    "path": "chapter-11-advanced-python/best_score.py",
+    "stdout": "Best 8\nNo scores\nBest 0\n"
+  },
+  {
+    "chapter": 11,
+    "page": 144,
+    "topic": "Optional keys and values",
+    "path": "chapter-11-advanced-python/shipment_keys.py",
+    "stdout": "True\nNone\nFalse\nNo note\n"
+  },
+  {
+    "chapter": 11,
+    "page": 146,
+    "topic": "Run two coroutines",
+    "path": "chapter-11-advanced-python/gather_labels.py",
+    "stdout": "['Box A', 'Box B']\n"
+  },
+  {
+    "chapter": 12,
+    "page": 147,
+    "topic": "Debugging & Testing",
+    "path": "chapter-12-debugging-testing/missing_label.py",
+    "stdout": "[1, 2] False\n[1, 2, 3] True\n"
+  },
+  {
+    "chapter": 12,
+    "page": 148,
+    "topic": "Pause with pdb",
+    "path": "chapter-12-debugging-testing/bin_labels.py",
+    "stdout": "[1, 2]\n",
+    "mode": "debug"
+  },
+  {
+    "chapter": 12,
+    "page": 149,
+    "topic": "Assertions and input",
+    "path": "chapter-12-debugging-testing/shop_cost.py",
+    "stdout": "0\nInvalid count\n"
+  },
+  {
+    "chapter": 12,
+    "page": 150,
+    "topic": "Test with unittest",
+    "path": "chapter-12-debugging-testing/test_cost.py",
+    "stdout": "",
+    "mode": "unittest",
+    "count": 3
+  },
+  {
+    "chapter": 12,
+    "page": 151,
+    "topic": "Test cases with pytest",
+    "path": "chapter-12-debugging-testing/test_orders.py",
+    "stdout": "",
+    "packages": [
+      "pytest==8.4.2"
+    ],
+    "mode": "pytest",
+    "count": 4
+  },
+  {
+    "chapter": 12,
+    "page": 152,
+    "topic": "Choose a log level",
+    "path": "chapter-12-debugging-testing/import_log.py",
+    "stdout": "",
+    "stderr": "WARNING Skipped row 7\n"
+  },
+  {
+    "chapter": 12,
+    "page": 153,
+    "topic": "Check a log message",
+    "path": "chapter-12-debugging-testing/test_log.py",
+    "stdout": "",
+    "mode": "unittest",
+    "count": 1
+  },
+  {
+    "chapter": 12,
+    "page": 154,
+    "topic": "Refactor a discount",
+    "path": "chapter-12-debugging-testing/sale_prices.py",
+    "stdout": "[1080, 765]\nTrue\n"
+  },
+  {
+    "chapter": 12,
+    "page": 155,
+    "topic": "Validate incoming data",
+    "path": "chapter-12-debugging-testing/order_qty.py",
+    "stdout": "3\n"
+  },
+  {
+    "chapter": 12,
+    "page": 156,
+    "topic": "Check a dependency",
+    "path": "chapter-12-debugging-testing/check_version.py",
+    "stdout": "8.4.2\n",
+    "packages": [
+      "pytest==8.4.2"
+    ]
+  },
+  {
+    "chapter": 13,
+    "page": 157,
+    "topic": "Cheat Sheets & Interview Q&A",
+    "path": "chapter-13-cheat-sheets-interview-qa/empty_rack.py",
+    "stdout": "Rack 2 is empty\n"
+  },
+  {
+    "chapter": 13,
+    "page": 158,
+    "topic": "Operators at a glance",
+    "path": "chapter-13-cheat-sheets-interview-qa/group_terms.py",
+    "stdout": "10 18\n-3 2 -7\n"
+  },
+  {
+    "chapter": 13,
+    "page": 159,
+    "topic": "Common built-ins",
+    "path": "chapter-13-cheat-sheets-interview-qa/pair_counts.py",
+    "stdout": "A 4\nC 7\n"
+  },
+  {
+    "chapter": 13,
+    "page": 160,
+    "topic": "String operations",
+    "path": "chapter-13-cheat-sheets-interview-qa/color_fields.py",
+    "stdout": "['red', '', 'tan']\nred||tan\n"
+  },
+  {
+    "chapter": 13,
+    "page": 161,
+    "topic": "Collection methods",
+    "path": "chapter-13-cheat-sheets-interview-qa/unique_bins.py",
+    "stdout": "[1, 2, 3]\n[3, 1]\n"
+  },
+  {
+    "chapter": 13,
+    "page": 162,
+    "topic": "Calls and methods",
+    "path": "chapter-13-cheat-sheets-interview-qa/ticket_bill.py",
+    "stdout": "11\n10\n"
+  },
+  {
+    "chapter": 13,
+    "page": 163,
+    "topic": "Imports and files",
+    "path": "chapter-13-cheat-sheets-interview-qa/row_stream.py",
+    "stdout": "7\n"
+  },
+  {
+    "chapter": 13,
+    "page": 164,
+    "topic": "Find the failing step",
+    "path": "chapter-13-cheat-sheets-interview-qa/qty_errors.py",
+    "stdout": "Missing\nBad text\n0\n"
+  },
+  {
+    "chapter": 13,
+    "page": 165,
+    "topic": "Q&A on shared data",
+    "path": "chapter-13-cheat-sheets-interview-qa/shared_shelf.py",
+    "stdout": "[['A', 'B']]\n[['A', 'B'], ['C']]\nFalse True\n"
+  },
+  {
+    "chapter": 13,
+    "page": 166,
+    "topic": "Q&A on scope and flow",
+    "path": "chapter-13-cheat-sheets-interview-qa/first_reading.py",
+    "stdout": "0 9\nmissing\n"
+  },
+  {
+    "chapter": 13,
+    "page": 167,
+    "topic": "Q&A on objects and imports",
+    "path": "chapter-13-cheat-sheets-interview-qa/ballot_boxes.py",
+    "stdout": "1 0\nFalse\n"
+  },
+  {
+    "chapter": 13,
+    "page": 168,
+    "topic": "Q&A on a failed read",
+    "path": "chapter-13-cheat-sheets-interview-qa/stopped_stream.py",
+    "stdout": "3\nBad line\nTrue Done\n"
+  }
+]

@@ -1,0 +1,4 @@
+# Main environment. Pages 103 and 104 use the separate Chapter 8 environment.
+-r chapter-07-modules-packages-libraries/requirements.txt
+-r chapter-09-file-handling-data-import-export/requirements.txt
+-r chapter-12-debugging-testing/requirements.txt

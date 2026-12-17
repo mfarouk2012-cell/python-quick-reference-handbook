@@ -1,0 +1,216 @@
+PYTHON QUICK REFERENCE HANDBOOK
+Mohamed Farouk  /  English paperback  /  17 December 2026
+
+Chapter checks on Linux
+=======================
+
+The Files column counts named Python files checked in this package.
+The Cases column counts separate editorial tests of the book's examples,
+fragments, commands, questions, and error cases. The two measures overlap
+and should not be added together. The editorial suite is run separately
+from the reader tools included in this package.
+
+Ch.  Files   Cases   Chapter
+01      6      37    Python Fundamentals
+02     12      74    Variables & Data Types
+03     14      89    Operators & Control Flow
+04     18     116    Collections
+05     14      99    Functions
+06     14      87    Object-Oriented Programming
+07     12      88    Modules, Packages & Libraries
+08      6      52    Python Libraries at a Glance
+09     16     133    File Handling & Data Import/Export
+10      8      95    Errors & Exceptions
+11     13     122    Advanced Python
+12     10     110    Debugging & Testing
+13     12     136    Cheat Sheets & Interview Q&A
+     -----   -----
+       155    1238   All passed
+
+Reader checks
+=============
+
+Full run                    155/155 files passed
+Standard library run        148/148 on CPython 3.13.5 and 3.12.16
+Chapter 1 practice           27/27  cases passed on CPython 3.13.5
+
+The standard library run explicitly excludes the seven files listed
+in SETUP.md. The full run includes them. The full run used CPython
+3.13.5 except for the data examples on pages 103 and 104, which ran
+on CPython 3.12.16. No Windows or macOS run was performed.
+
+Selected checks
+===============
+
+p. 94       Imported units.length and called to_cm(1.5).
+p. 100      Verified the missing-package result in a clean environment.
+p. 104      Matched orders.png to the embedded illustration in the book.
+pp. 119-120 Checked Stock!B2 in the original and the saved workbook copy.
+pp. 123-124 Verified both accepted orders and the rejected CSV row.
+p. 126      Confirmed the intended error and all three traceback frames.
+p. 148      Inspected the count, range stop and labels in pdb.
+pp. 150-153 Ran the three unittest cases, four pytest cases and one log test.
+
+Full run by filename
+====================
+
+Python Quick Reference Handbook | Chapter examples
+CPython 3.13.5 on Linux
+Pages 103 and 104: Python 3.12.16
+PASS  01 | p.   9 | convert.py
+PASS  01 | p.  10 | trace.py
+PASS  01 | p.  13 | ship.py
+PASS  01 | p.  14 | label.py
+PASS  01 | p.  15 | order.py
+PASS  01 | p.  16 | total.py
+PASS  02 | p.  17 | names.py
+PASS  02 | p.  18 | range_ends.py
+PASS  02 | p.  19 | readings.py
+PASS  02 | p.  20 | inspect_values.py
+PASS  02 | p.  21 | count.py
+PASS  02 | p.  22 | tenths.py
+PASS  02 | p.  23 | accents.py
+PASS  02 | p.  24 | orbit.py
+PASS  02 | p.  25 | label_text.py
+PASS  02 | p.  26 | colors.py
+PASS  02 | p.  27 | receipt.py
+PASS  02 | p.  28 | cafe.py
+PASS  03 | p.  29 | boxes.py
+PASS  03 | p.  30 | points.py
+PASS  03 | p.  31 | lists.py
+PASS  03 | p.  32 | average.py
+PASS  03 | p.  33 | flags.py
+PASS  03 | p.  34 | delivery.py
+PASS  03 | p.  35 | pickup.py
+PASS  03 | p.  36 | command.py
+PASS  03 | p.  37 | steps.py
+PASS  03 | p.  38 | even_numbers.py
+PASS  03 | p.  39 | scores.py
+PASS  03 | p.  40 | countdown.py
+PASS  03 | p.  41 | search.py
+PASS  03 | p.  42 | seats.py
+PASS  04 | p.  43 | list_readings.py
+PASS  04 | p.  44 | slices.py
+PASS  04 | p.  45 | add_items.py
+PASS  04 | p.  46 | fruit.py
+PASS  04 | p.  47 | single.py
+PASS  04 | p.  48 | point.py
+PASS  04 | p.  49 | stock.py
+PASS  04 | p.  50 | products.py
+PASS  04 | p.  51 | restock.py
+PASS  04 | p.  52 | merge.py
+PASS  04 | p.  53 | tags.py
+PASS  04 | p.  54 | groups.py
+PASS  04 | p.  55 | alias.py
+PASS  04 | p.  56 | copies.py
+PASS  04 | p.  57 | catalog.py
+PASS  04 | p.  58 | seats_map.py
+PASS  04 | p.  59 | counts.py
+PASS  04 | p.  60 | waiting.py
+PASS  05 | p.  61 | area.py
+PASS  05 | p.  62 | portions.py
+PASS  05 | p.  63 | shipping.py
+PASS  05 | p.  64 | pack.py
+PASS  05 | p.  65 | ticket.py
+PASS  05 | p.  66 | scaled.py
+PASS  05 | p.  67 | totals.py
+PASS  05 | p.  68 | report.py
+PASS  05 | p.  69 | names_local.py
+PASS  05 | p.  70 | multiply.py
+PASS  05 | p.  71 | scores_key.py
+PASS  05 | p.  72 | even_twice.py
+PASS  05 | p.  73 | twice.py
+PASS  05 | p.  74 | factorial.py
+PASS  06 | p.  75 | meters.py
+PASS  06 | p.  76 | advance.py
+PASS  06 | p.  77 | units.py
+PASS  06 | p.  78 | bags.py
+PASS  06 | p.  79 | parse_meter.py
+PASS  06 | p.  80 | box_area.py
+PASS  06 | p.  81 | labels.py
+PASS  06 | p.  82 | sale.py
+PASS  06 | p.  83 | route.py
+PASS  06 | p.  84 | panel.py
+PASS  06 | p.  85 | status.py
+PASS  06 | p.  86 | timer.py
+PASS  06 | p.  87 | seats_equal.py
+PASS  06 | p.  88 | coordinates.py
+PASS  07 | p.  89 | subject.py
+PASS  07 | p.  90 | sum_check.py
+PASS  07 | p.  91 | roots.py
+PASS  07 | p.  92 | math_names.py
+PASS  07 | p.  93 | converter.py
+PASS  07 | p.  93 | use.py
+PASS  07 | p.  94 | units/length.py
+PASS  07 | p.  94 | measure.py
+PASS  07 | p.  95 | locate.py
+PASS  07 | p.  96 | where.py
+PASS  07 | p.  98 | lexer.py
+PASS  07 | p. 100 | probe.py
+PASS  08 | p. 101 | daily.py
+PASS  08 | p. 102 | report_day.py
+PASS  08 | p. 103 | order_counts.py
+PASS  08 | p. 104 | bars.py
+PASS  08 | p. 105 | response.py
+PASS  08 | p. 106 | busy_days.py
+PASS  09 | p. 109 | locate_file.py
+PASS  09 | p. 110 | snapshot.py
+PASS  09 | p. 111 | log_status.py
+PASS  09 | p. 112 | endings.py
+PASS  09 | p. 113 | days.py
+PASS  09 | p. 114 | stream_total.py
+PASS  09 | p. 115 | cart.py
+PASS  09 | p. 116 | named_rows.py
+PASS  09 | p. 117 | order_text.py
+PASS  09 | p. 118 | order_file.py
+PASS  09 | p. 119 | read_stock.py
+PASS  09 | p. 120 | count_stock.py
+PASS  09 | p. 121 | practice.py
+PASS  09 | p. 122 | read_note.py
+PASS  09 | p. 123 | check_order.py
+PASS  09 | p. 124 | export_orders.py
+PASS  10 | p. 125 | pack_count.py
+PASS  10 | p. 126 | share.py
+PASS  10 | p. 127 | integer_cases.py
+PASS  10 | p. 128 | attempts.py
+PASS  10 | p. 129 | catalog_price.py
+PASS  10 | p. 130 | quantity.py
+PASS  10 | p. 131 | read_qty.py
+PASS  10 | p. 132 | report_title.py
+PASS  11 | p. 133 | even_squares.py
+PASS  11 | p. 134 | scan_prices.py
+PASS  11 | p. 135 | two_readers.py
+PASS  11 | p. 136 | byte_chunks.py
+PASS  11 | p. 137 | running_sum.py
+PASS  11 | p. 138 | square_stream.py
+PASS  11 | p. 139 | currency_labels.py
+PASS  11 | p. 140 | logged_call.py
+PASS  11 | p. 141 | block_exit.py
+PASS  11 | p. 142 | hold_seat.py
+PASS  11 | p. 143 | best_score.py
+PASS  11 | p. 144 | shipment_keys.py
+PASS  11 | p. 146 | gather_labels.py
+PASS  12 | p. 147 | missing_label.py
+PASS  12 | p. 148 | bin_labels.py
+PASS  12 | p. 149 | shop_cost.py
+PASS  12 | p. 150 | test_cost.py
+PASS  12 | p. 151 | test_orders.py
+PASS  12 | p. 152 | import_log.py
+PASS  12 | p. 153 | test_log.py
+PASS  12 | p. 154 | sale_prices.py
+PASS  12 | p. 155 | order_qty.py
+PASS  12 | p. 156 | check_version.py
+PASS  13 | p. 157 | empty_rack.py
+PASS  13 | p. 158 | group_terms.py
+PASS  13 | p. 159 | pair_counts.py
+PASS  13 | p. 160 | color_fields.py
+PASS  13 | p. 161 | unique_bins.py
+PASS  13 | p. 162 | ticket_bill.py
+PASS  13 | p. 163 | row_stream.py
+PASS  13 | p. 164 | qty_errors.py
+PASS  13 | p. 165 | shared_shelf.py
+PASS  13 | p. 166 | first_reading.py
+PASS  13 | p. 167 | ballot_boxes.py
+PASS  13 | p. 168 | stopped_stream.py
+
+155/155 files passed. 0 failed. 0 excluded by request.

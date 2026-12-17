@@ -1,0 +1,5 @@
+tags = set(["a", "b", "a"])
+fixed = frozenset(tags)
+tags.add("c")
+print(sorted(tags))
+print(len(fixed), "c" in fixed)
