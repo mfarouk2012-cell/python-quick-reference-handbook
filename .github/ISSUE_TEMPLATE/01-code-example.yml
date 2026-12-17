@@ -1,0 +1,72 @@
+name: Report a code problem
+description: A Python example fails, gives a different result or differs from the book.
+title: "[Example] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing reports](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/issues?q=is%3Aissue) before opening a new one.
+        **Reports are public.** Remove personal details, passwords, tokens and private paths. Use sample data and leave out full book pages.
+
+        Find the page and filename in the [code library](https://mfarouk2012-cell.github.io/#library). Page 126 demonstrates a traceback on purpose. Page 148 contains a debugging exercise.
+  - type: dropdown
+    id: chapter
+    attributes:
+      label: Chapter
+      options:
+        - "01 · Python Fundamentals (pp. 9–16)"
+        - "02 · Variables & Data Types (pp. 17–28)"
+        - "03 · Operators & Control Flow (pp. 29–42)"
+        - "04 · Collections (pp. 43–60)"
+        - "05 · Functions (pp. 61–74)"
+        - "06 · Object-Oriented Programming (pp. 75–88)"
+        - "07 · Modules, Packages & Libraries (pp. 89–100)"
+        - "08 · Python Libraries at a Glance (pp. 101–108)"
+        - "09 · File Handling & Data Import/Export (pp. 109–124)"
+        - "10 · Errors & Exceptions (pp. 125–132)"
+        - "11 · Advanced Python (pp. 133–146)"
+        - "12 · Debugging & Testing (pp. 147–156)"
+        - "13 · Cheat Sheets & Interview Q&A (pp. 157–168)"
+        - "I only know the page or filename"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page or filename
+      description: Include both if you have them. For two files on one page, name the file you ran.
+      placeholder: "Page 94, measure.py"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: Give the source of the file, working folder, command and any inputs or changes.
+      placeholder: |
+        I downloaded the page 94 bundle and extracted it.
+        From the folder containing measure.py, I ran python3 measure.py.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: "The chapter guide shows 150.0."
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the relevant output or the last line of the error after removing any private information.
+      placeholder: "Describe what appeared on your screen."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python version and operating system
+      description: If known, include the versions of any packages used by this example.
+      placeholder: "Python 3.13.5 on Linux"

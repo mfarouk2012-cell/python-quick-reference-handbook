@@ -1,0 +1,45 @@
+name: Report a download or setup problem
+description: A file is missing, a link fails or setup instructions are unclear.
+title: "[Setup] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing reports](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/issues?q=is%3Aissue) before opening a new one.
+        **Reports are public.** Remove personal details, passwords, tokens and private paths. Use sample data and leave out full book pages.
+
+        The [setup guide](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/blob/main/SETUP.md) lists the packages and Python versions for each group of examples.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did you get stuck?
+      options:
+        - "Code library or download link"
+        - "ZIP file or missing companion file"
+        - "Python environment or package installation"
+        - "Chapter guide or setup instructions"
+        - "Other setup problem"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Affected page, file, link or setup step
+      description: Use a public link without personal or temporary access information.
+      placeholder: "Chapter 9, page 120, count_stock.py"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What did you try and what happened?
+      description: Include the steps, what you expected, and any error message with private details removed.
+      placeholder: "Which button, file or instruction were you using when the problem started?"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device and software
+      description: Add your browser for download issues or your Python version for installation issues, if known.
+      placeholder: "Windows 11 and Firefox"

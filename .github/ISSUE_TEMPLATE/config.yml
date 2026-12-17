@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse the code library
+    url: "https://mfarouk2012-cell.github.io/#library"
+    about: Find a Python example by page, chapter or filename and download its companion files.
+  - name: Check setup and dependencies
+    url: "https://github.com/mfarouk2012-cell/python-quick-reference-handbook/blob/main/SETUP.md"
+    about: Choose a Python environment and install the packages your example needs.
