@@ -7,12 +7,15 @@
 [![Chapter tests on main](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/actions/workflows/test-chapters.yml/badge.svg?branch=main&event=push)](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/actions/workflows/test-chapters.yml)
 [![Latest release](https://img.shields.io/github/v/release/mfarouk2012-cell/python-quick-reference-handbook?label=release&labelColor=132C48&color=08776F)](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/releases/latest)
 [![Python 3.13 and 3.12 setup](https://img.shields.io/badge/Python-3.13%20%7C%203.12-245B9C?logo=python&logoColor=white&labelColor=132C48)](SETUP.md)
+[![Code Examples License v1.0](https://img.shields.io/badge/license-Code%20Examples%20v1.0-07575B?labelColor=132C48)](LICENSE.md)
 
 This companion follows the English paperback, pages 9–168. Its 13 chapter folders contain 155 named Python files. Each chapter guide pairs the printed page and topic with a command and the expected result.
 
-[![Download all 13 chapters as a ZIP file (v1.0.0)](https://img.shields.io/badge/Download%20examples-ZIP%20v1.0.0-08776F?style=for-the-badge&logo=github&labelColor=132C48)](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/archive/refs/tags/v1.0.0.zip)
+[![Download all 13 chapters as a ZIP file (v1.0.1)](https://img.shields.io/badge/Download%20examples-ZIP%20v1.0.1-08776F?style=for-the-badge&logo=github&labelColor=132C48)](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/archive/refs/tags/v1.0.1.zip)
 
 Use Python 3.13 for most examples and Python 3.12 for the table and chart on pages 103–104. See the [setup guide](SETUP.md) for dependencies.
+
+**Using the examples.** You may adapt individual examples in your own software, including paid client projects. For free lessons, show individual examples with credit to Mohamed Farouk, the book title and a link to the official repository. Ask for written permission before republishing or selling the collection. Read the [Code Examples License](LICENSE.md) for the full terms.
 
 ## Start with one example
 
