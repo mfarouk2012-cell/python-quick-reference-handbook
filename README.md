@@ -4,7 +4,15 @@
 
 **Mohamed Farouk** · Code Simplified Quick Reference Library · Book 01
 
+[![Chapter tests on main](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/actions/workflows/test-chapters.yml/badge.svg?branch=main&event=push)](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/actions/workflows/test-chapters.yml)
+[![Latest release](https://img.shields.io/github/v/release/mfarouk2012-cell/python-quick-reference-handbook?label=release&labelColor=132C48&color=08776F)](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/releases/latest)
+[![Python 3.13 and 3.12 setup](https://img.shields.io/badge/Python-3.13%20%7C%203.12-245B9C?logo=python&logoColor=white&labelColor=132C48)](SETUP.md)
+
 This companion follows the English paperback, pages 9–168. Its 13 chapter folders contain 155 named Python files. Each chapter guide pairs the printed page and topic with a command and the expected result.
+
+[![Download all 13 chapters as a ZIP file (v1.0.0)](https://img.shields.io/badge/Download%20examples-ZIP%20v1.0.0-08776F?style=for-the-badge&logo=github&labelColor=132C48)](https://github.com/mfarouk2012-cell/python-quick-reference-handbook/archive/refs/tags/v1.0.0.zip)
+
+Use Python 3.13 for most examples and Python 3.12 for the table and chart on pages 103–104. See the [setup guide](SETUP.md) for dependencies.
 
 ## Start with one example
 
