@@ -14,11 +14,12 @@ body:
     attributes:
       label: Where did you get stuck?
       options:
+        - "Other or unsure"
         - "Code library or download link"
         - "ZIP file or missing companion file"
         - "Python environment or package installation"
         - "Chapter guide or setup instructions"
-        - "Other setup problem"
+      default: 0
     validations:
       required: true
   - type: input

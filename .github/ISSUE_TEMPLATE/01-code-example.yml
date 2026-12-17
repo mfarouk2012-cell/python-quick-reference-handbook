@@ -14,7 +14,9 @@ body:
     id: chapter
     attributes:
       label: Chapter
+      description: Select the chapter if you know it. You can also identify the example by page or filename below.
       options:
+        - "Chapter not specified"
         - "01 · Python Fundamentals (pp. 9–16)"
         - "02 · Variables & Data Types (pp. 17–28)"
         - "03 · Operators & Control Flow (pp. 29–42)"
@@ -28,7 +30,7 @@ body:
         - "11 · Advanced Python (pp. 133–146)"
         - "12 · Debugging & Testing (pp. 147–156)"
         - "13 · Cheat Sheets & Interview Q&A (pp. 157–168)"
-        - "I only know the page or filename"
+      default: 0
     validations:
       required: true
   - type: input
