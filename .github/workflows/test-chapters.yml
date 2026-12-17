@@ -1,0 +1,90 @@
+name: Test handbook chapters
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  chapters:
+    name: Chapters 01–13
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python for pages 103 and 104
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Install Chapter 08 data dependencies
+        run: |
+          python -m venv "$RUNNER_TEMP/data"
+          "$RUNNER_TEMP/data/bin/python" -m pip install --only-binary=:all: -r chapter-08-python-libraries-at-a-glance/requirements.txt
+          "$RUNNER_TEMP/data/bin/python" -m pip check
+
+      - name: Set up Python for the main examples
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+
+      - name: Install main dependencies
+        id: setup
+        run: |
+          python -m venv "$RUNNER_TEMP/book"
+          "$RUNNER_TEMP/book/bin/python" -m pip install --only-binary=:all: -r requirements.txt
+          "$RUNNER_TEMP/book/bin/python" -m pip check
+
+      - name: Test every chapter, including third-party packages
+        run: |
+          "$RUNNER_TEMP/book/bin/python" tests/check_examples.py \
+            --data-python "$RUNNER_TEMP/data/bin/python" | tee "$RUNNER_TEMP/examples.log"
+
+      - name: Run additional Chapter 01 checks
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: |
+          "$RUNNER_TEMP/book/bin/python" tests/check_chapter_01.py | tee "$RUNNER_TEMP/chapter01.log"
+
+      - name: Summarize results and verify coverage
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          from collections import Counter
+          import json
+          import os
+          from pathlib import Path
+          import re
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          cases = json.loads(Path("tests/examples.json").read_text())
+          expected = Counter(case["chapter"] for case in cases)
+          log = (temp / "examples.log").read_text()
+          passed = Counter(map(int, re.findall(r"^PASS  (\d+) \|", log, re.M)))
+          print("## Python Quick Reference Handbook\n")
+          print("| Chapter | Passed | Expected |")
+          print("| --- | ---: | ---: |")
+          for n in range(1, 14):
+              print(f"| {n:02} | {passed[n]} | {expected[n]} |")
+          print(f"| **Total** | **{passed.total()}** | **{expected.total()}** |")
+          extra = (temp / "chapter01.log").read_text().splitlines()
+          if extra and re.fullmatch(r"\d+/\d+ checks passed\.", extra[-1]):
+              print(f"\nAdditional Chapter 01 checks — {extra[-1]}")
+
+          # The empty package initializer is checked by the module example.
+          sources = {str(p) for p in Path(".").glob("chapter-*/**/*.py")}
+          sources.discard("chapter-07-modules-packages-libraries/units/__init__.py")
+          mismatch = sources ^ {case["path"] for case in cases}
+          if mismatch:
+              raise SystemExit(f"Update tests/examples.json or restore missing files: {sorted(mismatch)}")
+          if set(expected) != set(range(1, 14)) or passed != expected:
+              raise SystemExit("Incomplete chapter coverage. See the example log for page and file names.")
+          PY
