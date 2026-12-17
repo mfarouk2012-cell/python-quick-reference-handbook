@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.book/
+.data/
+chapter-08-python-libraries-at-a-glance/orders.png
+chapter-09-file-handling-data-import-export/*.xlsx
+chapter-09-file-handling-data-import-export/*.txt
+!chapter-09-file-handling-data-import-export/requirements.txt
+chapter-09-file-handling-data-import-export/cart.csv
+chapter-09-file-handling-data-import-export/items.csv
+chapter-09-file-handling-data-import-export/order.json
+chapter-09-file-handling-data-import-export/orders.json
